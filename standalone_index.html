@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agenda TJMG</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+    <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+</head>
+<body class="bg-slate-50 text-slate-900">
+    <div id="root">Carregando Agenda TJMG...</div>
+    <script type="text/babel">
+        // --- COMPONENTS HERE --
+        function App() {
+            return React.createElement('div', { className: 'p-10 text-center font-bold text-2xl' }, 'Agenda TJMG');
+        }
+
+        // --- RENDER ---
+        try {
+            const root = ReactDOM.createRoot(document.getElementById('root'));
+            root.render(React.createElement(App));
+        } catch (e) {
+            console.error(e);
+            document.getElementById('root').innerHTML = "Erro: " + e.message;
+        }
+    </script>
+</body>
+</html>
